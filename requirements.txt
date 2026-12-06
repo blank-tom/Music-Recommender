@@ -1,0 +1,7 @@
+# Same libraries the project already used; no new dependencies were added.
+# Lower bounds only. Development testing was done on Python 3.12 with
+# pandas 3.0, numpy 2.4 and scikit-learn 1.8; older versions are untested.
+# (scikit-learn >= 1.2 is required for OneHotEncoder(sparse_output=...).)
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
